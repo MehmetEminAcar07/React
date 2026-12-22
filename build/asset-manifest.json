@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/static/css/main.2556df3f.css",
+    "main.js": "/static/js/main.57ca9e6f.js",
+    "static/js/453.8113cdc7.chunk.js": "/static/js/453.8113cdc7.chunk.js",
+    "static/media/ccsharp.png": "/static/media/ccsharp.f26a2bfd94883d8804b9.png",
+    "static/media/bootstrap5.png": "/static/media/bootstrap5.5fcccfc349632dc75191.png",
+    "static/media/kompleweb.jpg": "/static/media/kompleweb.5a75ec703847234e4e9d.jpg",
+    "static/media/angular.jpg": "/static/media/angular.1671348309817be31d87.jpg",
+    "index.html": "/index.html",
+    "main.2556df3f.css.map": "/static/css/main.2556df3f.css.map",
+    "main.57ca9e6f.js.map": "/static/js/main.57ca9e6f.js.map",
+    "453.8113cdc7.chunk.js.map": "/static/js/453.8113cdc7.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2556df3f.css",
+    "static/js/main.57ca9e6f.js"
+  ]
+}
